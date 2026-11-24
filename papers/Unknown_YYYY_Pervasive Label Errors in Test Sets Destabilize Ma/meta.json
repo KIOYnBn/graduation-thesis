@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "f37baf6c-06b8-4ea8-b527-76aad9795f38",
+  "title": "Pervasive Label Errors in Test Sets Destabilize Ma",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-11-24T13:51:26.149Z",
+  "updatedAt": "2026-11-24T13:53:15.599Z",
+  "lastOpenedAt": "2026-11-24T13:53:15.589Z",
+  "lastViewedAt": "2026-11-24T13:53:15.589Z",
+  "pinned": false,
+  "noteName": "Pervasive Label Errors in Test Sets Destabilize Ma.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
