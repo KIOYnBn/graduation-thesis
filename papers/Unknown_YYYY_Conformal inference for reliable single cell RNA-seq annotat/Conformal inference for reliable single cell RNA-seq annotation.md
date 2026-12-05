@@ -38,14 +38,3 @@
 
 ## 待办
 
-- [ ] pretend
-- [ ] plausible
-- [ ] assign
-- [ ] bluff
-- [ ] scheme
-- [ ] tradeoff
-- [ ] keep in mind
-- [ ] anomaly
-- [ ] naive
-- [ ] tumor
-- [ ] withheld

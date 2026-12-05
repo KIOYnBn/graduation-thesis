@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "id": "b3d8ba5c-d514-4e1a-adcf-1e0cabe0b5cf",
+  "title": "Conformal Prediction in Hierarchical Classification with Constrained Representation Complexity",
+  "authors": [
+    "Thomas Mortier"
+  ],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "可靠性分析",
+  "tags": [],
+  "importance": 3,
+  "progress": 87,
+  "status": "reading",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-05T08:39:35.508Z",
+  "updatedAt": "2026-12-05T14:59:13.375Z",
+  "lastOpenedAt": "2026-12-05T14:59:06.720Z",
+  "lastViewedAt": "2026-12-05T14:58:06.154Z",
+  "pinned": false,
+  "noteName": "Conformal Prediction in Hierarchical Classification with Constrained Representat.md",
+  "lastPage": 12,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
