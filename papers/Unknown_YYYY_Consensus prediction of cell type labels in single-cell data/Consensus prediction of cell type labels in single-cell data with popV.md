@@ -5,9 +5,11 @@
 [打开 PDF](origin.pdf)
 
 ## 收获
-
+1. 典型的投票机制
+2. Cell ontoloy
+3. 
 ## 创新点
-
+PopV runs eight prediction approaches, including classifiers such as random forest and support vector machines, plus methods that integrate datasets before assigning labels. It then combines their predictions using a structured vocabulary called the Cell Ontology.
 ## 研究问题
 
 ## 背景

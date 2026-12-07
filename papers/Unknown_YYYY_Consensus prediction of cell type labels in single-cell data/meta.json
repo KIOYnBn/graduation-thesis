@@ -9,18 +9,18 @@
   "field": "",
   "tags": [],
   "importance": 3,
-  "progress": 6,
+  "progress": 12,
   "status": "reading",
   "doi": "",
   "url": "",
   "abstract": "",
   "createdAt": "2026-12-07T02:36:47.372Z",
-  "updatedAt": "2026-12-07T05:37:29.706Z",
-  "lastOpenedAt": "2026-12-07T05:37:27.189Z",
-  "lastViewedAt": "2026-12-07T02:36:50.062Z",
+  "updatedAt": "2026-12-07T14:59:20.146Z",
+  "lastOpenedAt": "2026-12-07T14:59:20.140Z",
+  "lastViewedAt": "2026-12-07T14:59:20.140Z",
   "pinned": false,
   "noteName": "Consensus prediction of cell type labels in single-cell data with popV.md",
-  "lastPage": 1,
+  "lastPage": 3,
   "annotations": [
     {
       "id": "a-mxco2hyo-hl6qr",
@@ -49,11 +49,7 @@
       ],
       "text": "Existing methods for transferring cell-type labels lack proper uncertainty estimation for the resulting annotations,",
       "note": "",
-      "createdAt": "2026-12-07T02:44:08.688Z",
-      "style": {
-        "color": "#7aa7d8",
-        "width": 3.5
-      }
+      "createdAt": "2026-12-07T02:44:08.688Z"
     },
     {
       "id": "a-mxcpr6mk-9xeq1",
@@ -121,11 +117,7 @@
       ],
       "text": "Zoomed",
       "note": "",
-      "createdAt": "2026-12-07T04:10:05.054Z",
-      "style": {
-        "width": 3.6,
-        "color": "#7aa7d8"
-      }
+      "createdAt": "2026-12-07T04:10:05.054Z"
     }
   ],
   "annotationStyleVersion": 2,
