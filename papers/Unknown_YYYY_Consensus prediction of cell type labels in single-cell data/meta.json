@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "id": "d2798b49-eb9d-4701-9bec-829ee89860ac",
+  "title": "Consensus prediction of cell type labels in  single-cell data with popV",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 6,
+  "status": "reading",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-07T02:36:47.372Z",
+  "updatedAt": "2026-12-07T05:37:29.706Z",
+  "lastOpenedAt": "2026-12-07T05:37:27.189Z",
+  "lastViewedAt": "2026-12-07T02:36:50.062Z",
+  "pinned": false,
+  "noteName": "Consensus prediction of cell type labels in single-cell data with popV.md",
+  "lastPage": 1,
+  "annotations": [
+    {
+      "id": "a-mxco2hyo-hl6qr",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.8649040778725986,
+          "y": 0.35873867445278096,
+          "w": 0.06146335956175786,
+          "h": 0.018343451117009135
+        },
+        {
+          "x": 0.3650954770972439,
+          "y": 0.37948970352889755,
+          "w": 0.5743134356975209,
+          "h": 0.012644556560728326
+        },
+        {
+          "x": 0.3650954770972439,
+          "y": 0.39412624423436354,
+          "w": 0.22097072093881487,
+          "h": 0.018343451117009135
+        }
+      ],
+      "text": "Existing methods for transferring cell-type labels lack proper uncertainty estimation for the resulting annotations,",
+      "note": "",
+      "createdAt": "2026-12-07T02:44:08.688Z",
+      "style": {
+        "color": "#7aa7d8",
+        "width": 3.5
+      }
+    },
+    {
+      "id": "a-mxcpr6mk-9xeq1",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.48584674527050176,
+          "y": 0.42951860028630295,
+          "w": 0.06641612593689683,
+          "h": 0.01834346511195173
+        }
+      ],
+      "text": "ontology",
+      "note": "",
+      "createdAt": "2026-12-07T03:31:20.012Z"
+    },
+    {
+      "id": "a-mxcprwm0-lu648",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.6576205397231297,
+          "y": 0.42951860028630295,
+          "w": 0.05794878339706366,
+          "h": 0.01834346511195173
+        }
+      ],
+      "text": "scheme",
+      "note": "",
+      "createdAt": "2026-12-07T03:31:53.688Z"
+    },
+    {
+      "id": "a-mxcq39yt-il93h",
+      "kind": "underline",
+      "page": 2,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.8516147912759289,
+          "y": 0.27408173094039967,
+          "w": 0.056953373557291576,
+          "h": 0.012534710256546344
+        }
+      ],
+      "text": "quantified",
+      "note": "",
+      "createdAt": "2026-12-07T03:40:44.213Z"
+    },
+    {
+      "id": "a-mxcr50n2-ht7pp",
+      "kind": "underline",
+      "page": 4,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.6395834962569497,
+          "y": 0.8651134967450003,
+          "w": 0.04177857961917686,
+          "h": 0.012534682266661212
+        }
+      ],
+      "text": "Zoomed",
+      "note": "",
+      "createdAt": "2026-12-07T04:10:05.054Z",
+      "style": {
+        "width": 3.6,
+        "color": "#7aa7d8"
+      }
+    }
+  ],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
