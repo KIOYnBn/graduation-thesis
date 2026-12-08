@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "14ef59b2-51f0-423a-813e-873b8a89f5a9",
+  "title": "JOINTLY——interpretable joint clustering of single-cell transcriptomes",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-08T07:52:42.087Z",
+  "updatedAt": "2026-12-08T08:07:47.187Z",
+  "lastOpenedAt": "2026-12-08T08:07:47.166Z",
+  "lastViewedAt": "2026-12-08T08:07:47.166Z",
+  "pinned": false,
+  "noteName": "JOINTLY——interpretable joint clustering of single-cell transcriptomes.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}

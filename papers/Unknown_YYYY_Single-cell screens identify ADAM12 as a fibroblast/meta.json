@@ -1,0 +1,156 @@
+{
+  "version": 1,
+  "id": "e3c161b9-91dc-44ce-a328-39d41170461a",
+  "title": "Single-cell screens identify ADAM12 as a fibroblast",
+  "authors": [
+    "李健安"
+  ],
+  "year": 2026,
+  "venue": "Cancer Cell",
+  "impactFactor": 56.1,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 6,
+  "status": "reading",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-07T15:04:52.771Z",
+  "updatedAt": "2026-12-07T15:16:37.128Z",
+  "lastOpenedAt": "2026-12-07T15:16:14.934Z",
+  "lastViewedAt": "2026-12-07T15:15:31.793Z",
+  "pinned": false,
+  "noteName": "Single-cell screens identify ADAM12 as a fibroblast.md",
+  "lastPage": 1,
+  "annotations": [
+    {
+      "id": "a-mxdeor6l-gd0jl",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.5886924604630204,
+          "y": 0.4598482380901604,
+          "w": 0.0854551814357063,
+          "h": 0.018420867239605454
+        }
+      ],
+      "text": "fibroblasts.",
+      "note": "",
+      "createdAt": "2026-12-07T15:09:17.085Z"
+    },
+    {
+      "id": "a-mxdeqxce-iljo3",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.5886924604630204,
+          "y": 0.5489304753188352,
+          "w": 0.07549389122358485,
+          "h": 0.018420867239605454
+        }
+      ],
+      "text": "mediating",
+      "note": "",
+      "createdAt": "2026-12-07T15:10:58.382Z"
+    },
+    {
+      "id": "a-mxdesn11-2xnic",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.5886924604630204,
+          "y": 0.602315677681719,
+          "w": 0.13288805994960406,
+          "h": 0.01842090556874032
+        }
+      ],
+      "text": "immunotherapies",
+      "note": "",
+      "createdAt": "2026-12-07T15:12:18.325Z"
+    },
+    {
+      "id": "a-mxdetkvu-ir93f",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.6775930300208898,
+          "y": 0.4420553553965544,
+          "w": 0.07445776135825888,
+          "h": 0.018420867239605454
+        }
+      ],
+      "text": "screening",
+      "note": "",
+      "createdAt": "2026-12-07T15:13:02.202Z"
+    },
+    {
+      "id": "a-mxdewh5p-rcq2c",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.1123956233417592,
+          "y": 0.7380846410020401,
+          "w": 0.07564739701362866,
+          "h": 0.018420867239605454
+        }
+      ],
+      "text": "infiltration",
+      "note": "",
+      "createdAt": "2026-12-07T15:15:17.341Z"
+    },
+    {
+      "id": "a-mxdey6bw-7liph",
+      "kind": "underline",
+      "page": 2,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.5008961073136494,
+          "y": 0.16687381328207246,
+          "w": 0.14068531295621223,
+          "h": 0.03726042278415631
+        }
+      ],
+      "text": "impeding",
+      "note": "",
+      "createdAt": "2026-12-07T15:16:36.620Z"
+    }
+  ],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
