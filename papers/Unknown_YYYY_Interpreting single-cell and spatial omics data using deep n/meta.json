@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "id": "c0246958-89dd-46d5-b526-ea17f963e873",
+  "title": "Interpreting single-cell and spatial omics data using deep neural network training dynamics",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [
+    "深度学习"
+  ],
+  "importance": 5,
+  "progress": 5,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-08T08:25:47.713Z",
+  "updatedAt": "2026-12-08T09:38:46.616Z",
+  "lastOpenedAt": "2026-12-08T09:38:21.573Z",
+  "lastViewedAt": "2026-12-08T09:38:11.908Z",
+  "pinned": false,
+  "noteName": "Interpreting single-cell and spatial omics data using deep neural network traini.md",
+  "lastPage": 0,
+  "annotations": [
+    {
+      "id": "a-mxefz7vu-r0wxx",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.5164765710633675,
+          "y": 0.4188230494016994,
+          "w": 0.05734688173588054,
+          "h": 0.018343451117009135
+        }
+      ],
+      "text": ", sparse",
+      "note": "",
+      "createdAt": "2026-12-08T08:33:11.082Z"
+    },
+    {
+      "id": "a-mxeg8j84-fvxq7",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.6010341975136619,
+          "y": 0.5780766929570059,
+          "w": 0.08180604412497716,
+          "h": 0.01834345111700919
+        }
+      ],
+      "text": "erroneous",
+      "note": "",
+      "createdAt": "2026-12-08T08:40:25.684Z"
+    },
+    {
+      "id": "a-mxeg9ig9-ms683",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.7358201568800565,
+          "y": 0.595770470850326,
+          "w": 0.08620432170301351,
+          "h": 0.01834345111700919
+        }
+      ],
+      "text": "trajectories",
+      "note": "",
+      "createdAt": "2026-12-08T08:41:11.337Z"
+    },
+    {
+      "id": "a-mxegblk2-acacl",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.4484546550898212,
+          "y": 0.595770470850326,
+          "w": 0.09020050100708643,
+          "h": 0.01834345111700919
+        }
+      ],
+      "text": "delineating",
+      "note": "",
+      "createdAt": "2026-12-08T08:42:48.674Z"
+    },
+    {
+      "id": "a-mxegc8py-i4rek",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.42710406600264855,
+          "y": 0.6134642767335311,
+          "w": 0.10298137295457183,
+          "h": 0.01834345111700919
+        }
+      ],
+      "text": "heterogeneity",
+      "note": "",
+      "createdAt": "2026-12-08T08:43:18.694Z"
+    }
+  ],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
