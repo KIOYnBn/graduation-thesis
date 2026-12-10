@@ -2,9 +2,11 @@
   "version": 1,
   "id": "c0246958-89dd-46d5-b526-ea17f963e873",
   "title": "Interpreting single-cell and spatial omics data using deep neural network training dynamics",
-  "authors": [],
-  "year": null,
-  "venue": "",
+  "authors": [
+    "Jonathan Karin"
+  ],
+  "year": 2024,
+  "venue": "Nature computationalscience",
   "impactFactor": null,
   "field": "",
   "tags": [
@@ -17,9 +19,9 @@
   "url": "",
   "abstract": "",
   "createdAt": "2026-12-08T08:25:47.713Z",
-  "updatedAt": "2026-12-08T09:38:46.616Z",
-  "lastOpenedAt": "2026-12-08T09:38:21.573Z",
-  "lastViewedAt": "2026-12-08T09:38:11.908Z",
+  "updatedAt": "2026-12-09T10:06:31.681Z",
+  "lastOpenedAt": "2026-12-09T10:06:21.222Z",
+  "lastViewedAt": "2026-12-09T10:06:21.222Z",
   "pinned": false,
   "noteName": "Interpreting single-cell and spatial omics data using deep neural network traini.md",
   "lastPage": 0,
