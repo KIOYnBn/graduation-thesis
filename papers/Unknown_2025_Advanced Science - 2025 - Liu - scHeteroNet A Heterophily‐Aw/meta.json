@@ -1,0 +1,139 @@
+{
+  "version": 1,
+  "id": "917bdfc1-0333-4f93-b354-062f2457ec20",
+  "title": "Advanced Science - 2025 - Liu - scHeteroNet A Heterophily‐Aware Graph Neural Network for Accurate Cell Type Annotation and",
+  "authors": [
+    "Liu jiacheng"
+  ],
+  "year": 2025,
+  "venue": "Advanced science",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 5,
+  "progress": 7,
+  "status": "done",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-10T15:01:22.245Z",
+  "updatedAt": "2026-12-10T15:25:25.025Z",
+  "lastOpenedAt": "2026-12-10T15:24:46.810Z",
+  "lastViewedAt": "2026-12-10T15:24:28.967Z",
+  "pinned": false,
+  "noteName": "Advanced Science - 2025 - Liu - scHeteroNet A Heterophily‐Aware Graph Neural Net.md",
+  "lastPage": 0,
+  "annotations": [
+    {
+      "id": "a-mxhoqp9c-bmabh",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.38796807490124363,
+          "y": 0.2570887688714773,
+          "w": 0.06247252842875328,
+          "h": 0.01823379835679012
+        }
+      ],
+      "text": "unveiled",
+      "note": "",
+      "createdAt": "2026-12-10T15:01:48.768Z"
+    },
+    {
+      "id": "a-mxhoubsu-mg8u1",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.08539858772324393,
+          "y": 0.33987965657716857,
+          "w": 0.07287003936866743,
+          "h": 0.01823379835679012
+        }
+      ],
+      "text": "homophily",
+      "note": "",
+      "createdAt": "2026-12-10T15:04:37.950Z"
+    },
+    {
+      "id": "a-mxhoy2jb-oop75",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.08539858772324393,
+          "y": 0.38947693207880935,
+          "w": 0.08832618682022036,
+          "h": 0.018233784209725157
+        }
+      ],
+      "text": "incorporates",
+      "note": "",
+      "createdAt": "2026-12-10T15:07:32.567Z"
+    },
+    {
+      "id": "a-mxhoyk4p-h5yab",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.26753045676883896,
+          "y": 0.38947693207880935,
+          "w": 0.053352022554689904,
+          "h": 0.018233784209725157
+        }
+      ],
+      "text": "novelty",
+      "note": "",
+      "createdAt": "2026-12-10T15:07:55.369Z"
+    },
+    {
+      "id": "a-mxhoyqfe-5ro8m",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.32087682696639924,
+          "y": 0.38947693207880935,
+          "w": 0.08611630111534391,
+          "h": 0.018233784209725157
+        }
+      ],
+      "text": "propagation",
+      "note": "",
+      "createdAt": "2026-12-10T15:08:03.530Z"
+    }
+  ],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
