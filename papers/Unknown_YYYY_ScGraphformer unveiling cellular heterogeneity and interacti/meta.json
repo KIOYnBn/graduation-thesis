@@ -2,26 +2,46 @@
   "version": 1,
   "id": "acf07750-f87c-4aa2-8640-ae05ce3deb97",
   "title": "ScGraphformer unveiling cellular heterogeneity and interactions in scRNA-seq data using a scalable graph transformer network",
-  "authors": [],
-  "year": null,
-  "venue": "",
+  "authors": [
+    "fan xinggu"
+  ],
+  "year": 2024,
+  "venue": "communications biology",
   "impactFactor": null,
   "field": "",
   "tags": [],
   "importance": 3,
-  "progress": 0,
-  "status": "todo",
+  "progress": 7,
+  "status": "archived",
   "doi": "",
   "url": "",
   "abstract": "",
   "createdAt": "2026-12-10T15:27:44.628Z",
-  "updatedAt": "2026-12-10T15:27:55.464Z",
-  "lastOpenedAt": "2026-12-10T15:27:55.424Z",
-  "lastViewedAt": "2026-12-10T15:27:55.424Z",
+  "updatedAt": "2026-12-11T08:25:20.533Z",
+  "lastOpenedAt": "2026-12-11T08:24:36.173Z",
+  "lastViewedAt": "2026-12-11T08:24:34.415Z",
   "pinned": false,
   "noteName": "ScGraphformer unveiling cellular heterogeneity and interactions in scRNA-seq dat.md",
   "lastPage": 0,
-  "annotations": [],
+  "annotations": [
+    {
+      "id": "a-mxip08l1-uzr61",
+      "kind": "underline",
+      "page": 1,
+      "color": "yellow",
+      "rects": [
+        {
+          "x": 0.7256037482761861,
+          "y": 0.39075755182738287,
+          "w": 0.05367792755711254,
+          "h": 0.018413261744186005
+        }
+      ],
+      "text": "pivotal",
+      "note": "",
+      "createdAt": "2026-12-11T07:56:59.893Z"
+    }
+  ],
   "annotationStyleVersion": 2,
   "styles": {
     "highlight": {

@@ -7,15 +7,17 @@
 ## 收获
 
 ## 创新点
-
+基于scRNA-seq数据， 融合GNN与Transformer构建模型
 ## 研究问题
 
 ## 背景
 
 ## 方法
 
+![image](assets/p3-20261211-161112.png)
+
+![image](assets/p3-20261211-161124.png)
 ## 关键结论
 
 ## 待办
 
-- [ ] 
