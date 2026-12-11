@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "id": "acf07750-f87c-4aa2-8640-ae05ce3deb97",
+  "title": "ScGraphformer unveiling cellular heterogeneity and interactions in scRNA-seq data using a scalable graph transformer network",
+  "authors": [],
+  "year": null,
+  "venue": "",
+  "impactFactor": null,
+  "field": "",
+  "tags": [],
+  "importance": 3,
+  "progress": 0,
+  "status": "todo",
+  "doi": "",
+  "url": "",
+  "abstract": "",
+  "createdAt": "2026-12-10T15:27:44.628Z",
+  "updatedAt": "2026-12-10T15:27:55.464Z",
+  "lastOpenedAt": "2026-12-10T15:27:55.424Z",
+  "lastViewedAt": "2026-12-10T15:27:55.424Z",
+  "pinned": false,
+  "noteName": "ScGraphformer unveiling cellular heterogeneity and interactions in scRNA-seq dat.md",
+  "lastPage": 0,
+  "annotations": [],
+  "annotationStyleVersion": 2,
+  "styles": {
+    "highlight": {
+      "color": "#f2c94c",
+      "opacity": 0.38,
+      "paddingY": 0.04
+    },
+    "underline": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 2,
+      "offset": 0.9
+    },
+    "strikethrough": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    },
+    "note": {
+      "color": "#f2c94c",
+      "opacity": 1,
+      "width": 1.6,
+      "offset": 0.5
+    }
+  }
+}
