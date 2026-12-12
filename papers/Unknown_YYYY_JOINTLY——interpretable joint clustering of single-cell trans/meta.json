@@ -11,46 +11,19 @@
   "field": "去批次",
   "tags": [],
   "importance": 1,
-  "progress": 0,
-  "status": "todo",
+  "progress": 7,
+  "status": "reading",
   "doi": "",
   "url": "",
   "abstract": "",
   "createdAt": "2026-12-08T07:52:42.087Z",
-  "updatedAt": "2026-12-08T08:20:39.565Z",
-  "lastOpenedAt": "2026-12-08T08:19:25.915Z",
-  "lastViewedAt": "2026-12-08T08:19:25.915Z",
+  "updatedAt": "2026-12-12T03:33:13.197Z",
+  "lastOpenedAt": "2026-12-12T03:33:06.301Z",
+  "lastViewedAt": "2026-12-12T03:26:09.854Z",
   "pinned": false,
   "noteName": "JOINTLY——interpretable joint clustering of single-cell transcriptomes.md",
   "lastPage": 0,
-  "annotations": [
-    {
-      "id": "a-mxef8bqg-su3z4",
-      "kind": "underline",
-      "page": 1,
-      "color": "yellow",
-      "rects": [
-        {
-          "x": 0.8662854098327066,
-          "y": 0.32445457090498464,
-          "w": 0.04871283184728403,
-          "h": 0.01803772459923525
-        },
-        {
-          "x": 0.36499392060171126,
-          "y": 0.34214835579577596,
-          "w": 0.04865589922382724,
-          "h": 0.01803773159670652
-        }
-      ],
-      "text": "home- ostasis",
-      "note": "",
-      "createdAt": "2026-12-08T08:12:16.360Z",
-      "style": {
-        "width": 3.4
-      }
-    }
-  ],
+  "annotations": [],
   "annotationStyleVersion": 2,
   "styles": {
     "highlight": {
